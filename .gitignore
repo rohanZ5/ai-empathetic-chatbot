@@ -29,3 +29,6 @@ dist/
 logs/
 .DS_Store
 AI_Accuracy_Report.csv
+
+# Local Claude Code settings (kept on this machine only)
+.claude/
