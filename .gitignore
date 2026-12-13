@@ -1,0 +1,31 @@
+# Dependencies and environments
+node_modules/
+venv/
+myenv/
+__pycache__/
+.pytest_cache/
+
+# Local-only notes (task lists, report working notes, design drafts)
+notes/
+
+# Secrets: real .env files are never committed (the .env.example files are).
+.env
+.env.*
+!.env.example
+
+# Model weights and training output (the model is not stored in the repo; see README).
+# Leading "/" = top-level folders only: auth-backend/models/ (Mongoose schemas) and
+# training/results/ (evidence) must be committed.
+/models/
+/checkpoints/
+/results/
+# Output of training/train_emotion_model.py when it is run from inside training/.
+/training/models/
+
+# Build output, logs, OS files, generated reports
+dist/
+*.log
+# Output of ./start.sh
+logs/
+.DS_Store
+AI_Accuracy_Report.csv

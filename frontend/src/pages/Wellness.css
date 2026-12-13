@@ -1,0 +1,384 @@
+.wellness-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+  width: 100%;
+}
+
+.wellness-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.wellness-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-primary-deep);
+  margin-bottom: 0.35rem;
+}
+
+.wellness-header h1 {
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  margin-bottom: 0.4rem;
+}
+
+.wellness-lead {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  color: var(--color-text-main);
+  margin-bottom: 0.3rem;
+}
+
+.wellness-detail {
+  color: var(--color-text-muted);
+  font-size: 0.92rem;
+  max-width: 40rem;
+  line-height: 1.55;
+}
+
+.wellness-achievements-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.9rem 1.1rem;
+  color: var(--color-primary-deep);
+  min-width: 220px;
+  transition: transform var(--transition-fast);
+}
+
+.wellness-achievements-link:hover {
+  transform: translateY(-2px);
+}
+
+.wellness-achievements-link span {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--color-text-muted);
+}
+
+.wellness-achievements-link strong {
+  display: block;
+  font-size: 0.95rem;
+  color: var(--color-text-main);
+}
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.75rem;
+}
+
+.kpi-card {
+  padding: 1.1rem 1.2rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.kpi-glyph {
+  color: var(--color-primary-deep);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.kpi-value {
+  font-family: var(--font-heading);
+  font-size: 1.45rem;
+  font-weight: 500;
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+.kpi-label {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+}
+
+.focus-banner {
+  padding: 1.35rem 1.45rem;
+}
+
+.focus-banner.tone-low {
+  border-color: rgba(228, 154, 104, 0.4);
+  background: rgba(228, 154, 104, 0.1);
+}
+
+.focus-banner.tone-caution {
+  border-color: rgba(240, 196, 154, 0.5);
+  background: rgba(240, 196, 154, 0.14);
+}
+
+.focus-banner.tone-positive {
+  border-color: rgba(111, 176, 135, 0.4);
+  background: rgba(111, 176, 135, 0.1);
+}
+
+.focus-kicker {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+  margin-bottom: 0.35rem;
+}
+
+.focus-banner h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.45rem;
+}
+
+.focus-banner p {
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+  line-height: 1.55;
+  max-width: 48rem;
+}
+
+.focus-avoid {
+  margin-top: 0.75rem !important;
+  font-size: 0.85rem !important;
+}
+
+.wellness-main-grid {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 1rem;
+  align-items: stretch;
+}
+
+.chart-container {
+  padding: 1.25rem 1.35rem;
+}
+
+.section-title {
+  font-size: 1.2rem;
+  margin-bottom: 0.35rem;
+}
+
+.section-hint {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  margin-bottom: 1rem;
+  max-width: 40rem;
+  line-height: 1.5;
+}
+
+.mood-day-table {
+  margin-top: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.mood-day-row {
+  display: grid;
+  grid-template-columns: 56px 1.2fr 1fr 90px;
+  gap: 0.75rem;
+  align-items: center;
+  padding: 0.65rem 0.85rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.5);
+  border: 1px solid rgba(46, 53, 40, 0.06);
+}
+
+.mdr-day {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.mdr-emotion {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.mdr-band {
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.mdr-band.tone-positive { color: var(--color-primary-deep); }
+.mdr-band.tone-caution { color: #9a6f45; }
+.mdr-band.tone-low { color: #8a5530; }
+.mdr-band.tone-empty,
+.mdr-band.tone-neutral { color: var(--color-text-muted); }
+
+.mdr-count {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  text-align: right;
+}
+
+.top-emotions {
+  margin-top: 1.15rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(46, 53, 40, 0.07);
+}
+
+.top-emotions h3 {
+  font-size: 0.9rem;
+  margin-bottom: 0.55rem;
+}
+
+.emotion-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.emotion-pill {
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: rgba(201, 184, 221, 0.28);
+  color: #6f5f85;
+}
+
+.exercise-section,
+.habits-section {
+  margin-top: 0.25rem;
+}
+
+.section-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+  margin-bottom: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.exercise-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0.85rem;
+}
+
+.exercise-card {
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.exercise-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.exercise-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(111, 176, 135, 0.16);
+  color: var(--color-primary-deep);
+}
+
+.exercise-meta {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.exercise-card h3 {
+  font-size: 1.05rem;
+}
+
+.exercise-why,
+.exercise-how {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+.exercise-done {
+  margin-top: auto;
+  padding: 0.65rem 0.9rem;
+  border-radius: 999px;
+  background: var(--color-primary);
+  color: var(--color-text-on-accent);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.exercise-done.is-done {
+  background: var(--color-primary-deep);
+}
+
+.exercise-done:disabled {
+  cursor: default;
+}
+
+.habits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.75rem;
+}
+
+.habit-card {
+  padding: 1.1rem 1.15rem;
+}
+
+.habit-icon {
+  display: inline-flex;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  align-items: center;
+  justify-content: center;
+  background: rgba(240, 196, 154, 0.28);
+  color: #9a6f45;
+  margin-bottom: 0.55rem;
+}
+
+.habit-card h3 {
+  font-size: 0.95rem;
+  margin-bottom: 0.3rem;
+}
+
+.habit-card p {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+.wellness-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.wellness-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-primary-deep);
+}
+
+@media (max-width: 960px) {
+  .wellness-main-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mood-day-row {
+    grid-template-columns: 48px 1fr;
+    grid-template-rows: auto auto;
+  }
+
+  .mdr-band,
+  .mdr-count {
+    grid-column: 2;
+  }
+
+  .mdr-count {
+    text-align: left;
+  }
+}

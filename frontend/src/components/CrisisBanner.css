@@ -1,0 +1,82 @@
+/* Crisis interrupt — attention amber, calm not alarming */
+.crisis-banner {
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+  padding: 1rem 1.15rem;
+  margin-bottom: 0.85rem;
+  border-radius: var(--radius-md);
+  background: rgba(228, 154, 104, 0.16);
+  border: 1px solid rgba(228, 154, 104, 0.45);
+  animation: fadeInUp var(--transition-main) forwards;
+}
+
+.crisis-banner-icon {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(228, 154, 104, 0.28);
+  color: #9a5530;
+}
+
+.crisis-banner-copy h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.3rem;
+}
+
+.crisis-banner-copy p {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  line-height: 1.55;
+}
+
+.crisis-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.85rem;
+}
+
+.crisis-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.crisis-btn.primary {
+  background: var(--color-attention);
+  color: #fff;
+}
+
+.crisis-btn.secondary {
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(46, 53, 40, 0.12);
+  color: var(--color-text-main);
+}
+
+.crisis-dismiss {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  padding: 0.5rem 0.65rem;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.crisis-banner-message {
+  margin-bottom: 0.35rem;
+  color: var(--color-text-main) !important;
+}
+
+@media (max-width: 900px) {
+  .crisis-banner {
+    flex-direction: column;
+  }
+}

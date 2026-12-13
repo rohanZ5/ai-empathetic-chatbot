@@ -1,0 +1,35 @@
+{
+  "device": "cuda (Tesla T4)",
+  "base_model": "roberta-base",
+  "epochs": 5.0,
+  "learning_rate": 2e-05,
+  "class_weights": true,
+  "tuned_threshold": 0.6,
+  "per_class_thresholds": {
+    "micro_f1": 0.5999295029961227,
+    "macro_f1": 0.5246783786659217,
+    "weighted_f1": 0.602253734438749,
+    "micro_precision": 0.5416242362525459,
+    "micro_recall": 0.6723021014378259,
+    "exact_match_accuracy": 0.39800995024875624
+  },
+  "val_macro_f1_global_threshold": 0.5338211981508716,
+  "val_macro_f1_per_class_thresholds": 0.5546357696184702,
+  "top1_accuracy": 0.6032798968122352,
+  "threshold_0.5": {
+    "micro_f1": 0.5643247566991068,
+    "macro_f1": 0.519365930521822,
+    "weighted_f1": 0.5829831796537523,
+    "micro_precision": 0.48806641300588033,
+    "micro_recall": 0.6688260388686996,
+    "exact_match_accuracy": 0.34346784595540814
+  },
+  "threshold_0.6": {
+    "micro_f1": 0.5730671830776106,
+    "macro_f1": 0.5219229573207915,
+    "weighted_f1": 0.5783270606893629,
+    "micro_precision": 0.5420600253628294,
+    "micro_recall": 0.6078369410649391,
+    "exact_match_accuracy": 0.4079601990049751
+  }
+}

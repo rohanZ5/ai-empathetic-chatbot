@@ -1,0 +1,567 @@
+.find-help-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  width: 100%;
+}
+
+.fh-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-primary-deep);
+  margin-bottom: 0.35rem;
+}
+
+.find-help-header h1 {
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  margin-bottom: 0.35rem;
+}
+
+.find-help-header p {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  max-width: 42rem;
+  line-height: 1.55;
+}
+
+/* Seek emergency help */
+.seek-help-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  padding: 1.2rem 1.35rem;
+  border-radius: var(--radius-md);
+  background: rgba(228, 154, 104, 0.16);
+  border: 1px solid rgba(228, 154, 104, 0.45);
+}
+
+.seek-help-copy {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  flex: 1;
+  min-width: 220px;
+}
+
+.seek-help-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(228, 154, 104, 0.35);
+  color: #8a5530;
+  flex-shrink: 0;
+}
+
+.seek-help-copy h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.25rem;
+}
+
+.seek-help-copy p {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+  max-width: 36rem;
+}
+
+.seek-help-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.seek-call-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.85rem 1.35rem;
+  border-radius: 999px;
+  background: #D98E5F;
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.95rem;
+  box-shadow: 0 12px 28px -14px rgba(217, 142, 95, 0.7);
+  transition: transform var(--transition-fast), filter var(--transition-fast);
+}
+
+.seek-call-btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+
+.seek-hospitals-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.85rem 1.15rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(46, 53, 40, 0.12);
+  color: var(--color-text-main);
+  font-weight: 500;
+  font-size: 0.85rem;
+}
+
+.seek-hospitals-btn:hover {
+  background: #fff;
+}
+
+/* Hotlines */
+.hotlines-strip {
+  padding: 1rem 1.15rem;
+  border-radius: var(--radius-md);
+  background: rgba(228, 154, 104, 0.1);
+  border: 1px solid rgba(228, 154, 104, 0.3);
+}
+
+.hotlines-label {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #9a5530;
+  margin-bottom: 0.75rem;
+}
+
+.hotlines-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.65rem;
+}
+
+.hotline-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.85rem 0.95rem;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(228, 154, 104, 0.22);
+  color: var(--color-text-main);
+  transition: transform var(--transition-fast);
+}
+
+.hotline-card.urgent {
+  border-color: rgba(217, 142, 95, 0.55);
+  background: rgba(255, 252, 246, 0.95);
+}
+
+.hotline-card:hover {
+  transform: translateY(-2px);
+}
+
+.hotline-card svg {
+  color: #9a5530;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.hotline-card strong {
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 0.15rem;
+}
+
+.hotline-card span {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  line-height: 1.4;
+}
+
+/* Search */
+.search-section {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.mode-toggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.45rem;
+  padding: 0.3rem;
+  border-radius: 999px;
+  background: rgba(46, 53, 40, 0.05);
+}
+
+.mode-toggle button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.65rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
+.mode-toggle button.active {
+  background: #fff;
+  color: var(--color-primary-deep);
+  box-shadow: 0 4px 14px -8px rgba(46, 53, 40, 0.25);
+}
+
+.search-form {
+  display: flex;
+  gap: 0.55rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.search-input-wrapper {
+  flex: 1;
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-width: 200px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 1rem;
+  color: var(--color-text-muted);
+}
+
+.search-input-wrapper input {
+  width: 100%;
+  padding: 0.85rem 1rem 0.85rem 2.75rem;
+  background: rgba(255, 252, 246, 0.85);
+  border: 1px solid rgba(46, 53, 40, 0.1);
+  border-radius: 999px;
+  color: var(--color-text-main);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+}
+
+.search-input-wrapper input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(111, 176, 135, 0.15);
+}
+
+.locate-btn,
+.search-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  height: 48px;
+  padding: 0 1.15rem;
+  border-radius: 999px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.locate-btn {
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(46, 53, 40, 0.12);
+  color: var(--color-text-main);
+  font-size: 0.85rem;
+}
+
+.search-btn {
+  background: var(--color-primary);
+  color: var(--color-text-on-accent);
+  font-size: 0.875rem;
+}
+
+.search-btn:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+}
+
+.search-btn:disabled,
+.locate-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.city-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.city-chip {
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  background: rgba(111, 176, 135, 0.1);
+  color: var(--color-primary-deep);
+  border: 1px solid rgba(111, 176, 135, 0.22);
+}
+
+.city-chip.active,
+.city-chip:hover {
+  background: rgba(111, 176, 135, 0.22);
+}
+
+.fh-error {
+  font-size: 0.85rem;
+  color: #8a5530;
+  padding: 0.65rem 0.9rem;
+  border-radius: 12px;
+  background: rgba(228, 154, 104, 0.12);
+  border: 1px solid rgba(228, 154, 104, 0.3);
+}
+
+.content-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+@media (min-width: 1024px) {
+  .content-layout {
+    flex-direction: row;
+    align-items: stretch;
+  }
+
+  .map-section {
+    flex: 1.35;
+    min-height: 480px;
+  }
+
+  .results-section {
+    flex: 1;
+    max-height: 560px;
+    overflow-y: auto;
+  }
+}
+
+.map-section {
+  width: 100%;
+  height: 360px;
+  padding: 0.55rem;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.map-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.55rem 0.55rem;
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.map-toolbar span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.map-mode-tag {
+  font-weight: 600;
+  color: var(--color-primary-deep);
+}
+
+.map-container {
+  flex: 1;
+  width: 100%;
+  min-height: 280px;
+  border-radius: calc(var(--radius-md) - 4px);
+  overflow: hidden;
+  border: 1px solid rgba(46, 53, 40, 0.08);
+  z-index: 0;
+}
+
+.results-header h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.75rem;
+}
+
+.results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.professional-card {
+  padding: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  cursor: pointer;
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
+  border: 1px solid transparent;
+}
+
+.professional-card:hover,
+.professional-card.selected {
+  transform: translateY(-2px);
+  border-color: rgba(111, 176, 135, 0.4);
+}
+
+.professional-card.is-hospital.selected {
+  border-color: rgba(217, 142, 95, 0.5);
+}
+
+.prof-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-bottom: 0.2rem;
+}
+
+.prof-header h3 {
+  font-size: 1.05rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.nearest-tag {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  padding: 0.15rem 0.45rem;
+  border-radius: 999px;
+  background: rgba(111, 176, 135, 0.18);
+  color: var(--color-primary-deep);
+}
+
+.is-hospital .nearest-tag {
+  background: rgba(228, 154, 104, 0.25);
+  color: #8a5530;
+}
+
+.distance {
+  font-size: 0.7rem;
+  color: var(--color-primary-deep);
+  background: rgba(111, 176, 135, 0.14);
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.specialty {
+  font-weight: 500;
+  font-size: 0.85rem;
+  margin-bottom: 0.2rem;
+}
+
+.address {
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+}
+
+.prof-actions {
+  display: flex;
+  gap: 0.55rem;
+}
+
+.contact-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.6rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.contact-btn.primary {
+  background: var(--color-primary);
+  color: var(--color-text-on-accent);
+}
+
+.is-hospital .contact-btn.primary {
+  background: #D98E5F;
+}
+
+.contact-btn.secondary {
+  background: rgba(255, 255, 255, 0.75);
+  color: var(--color-text-main);
+  border: 1px solid rgba(46, 53, 40, 0.1);
+}
+
+.skeleton {
+  pointer-events: none;
+}
+
+.skeleton-line {
+  height: 14px;
+  background: linear-gradient(
+    90deg,
+    rgba(46, 53, 40, 0.05) 25%,
+    rgba(46, 53, 40, 0.1) 50%,
+    rgba(46, 53, 40, 0.05) 75%
+  );
+  background-size: 200% 100%;
+  animation: fh-loading 1.5s infinite;
+  border-radius: 8px;
+  margin-bottom: 0.55rem;
+}
+
+.skeleton-line.title { width: 60%; height: 18px; }
+.skeleton-line.subtitle { width: 40%; }
+.skeleton-line.text { width: 80%; }
+
+@keyframes fh-loading {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.no-results,
+.pre-search-state {
+  padding: 1.75rem 1.15rem;
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.fh-disclaimer {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+.fh-disclaimer a {
+  color: var(--color-primary-deep);
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .mode-toggle {
+    grid-template-columns: 1fr;
+    border-radius: 16px;
+  }
+
+  .search-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .locate-btn,
+  .search-btn {
+    width: 100%;
+  }
+
+  .seek-help-actions {
+    width: 100%;
+  }
+
+  .seek-call-btn,
+  .seek-hospitals-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

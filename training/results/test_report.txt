@@ -1,0 +1,116 @@
+
+Top-1 accuracy (top emotion is correct): 0.6033
+
+===== TEST SET REPORT (threshold_0.5) =====
+Exact-match accuracy: 0.3435
+                precision    recall  f1-score   support
+
+    admiration      0.617     0.798     0.696       504
+     amusement      0.712     0.947     0.813       264
+         anger      0.443     0.571     0.499       198
+     annoyance      0.304     0.522     0.384       320
+      approval      0.365     0.521     0.429       351
+        caring      0.343     0.541     0.420       135
+     confusion      0.245     0.765     0.371       153
+     curiosity      0.422     0.842     0.562       284
+        desire      0.533     0.590     0.560        83
+disappointment      0.228     0.477     0.308       151
+   disapproval      0.315     0.633     0.421       267
+       disgust      0.427     0.618     0.505       123
+ embarrassment      0.444     0.432     0.438        37
+    excitement      0.269     0.573     0.366       103
+          fear      0.458     0.833     0.591        78
+     gratitude      0.814     0.946     0.875       352
+         grief      0.667     0.333     0.444         6
+           joy      0.420     0.720     0.531       161
+          love      0.723     0.912     0.807       238
+   nervousness      0.400     0.435     0.417        23
+      optimism      0.474     0.629     0.540       186
+         pride      0.583     0.438     0.500        16
+   realization      0.181     0.310     0.228       145
+        relief      0.258     0.727     0.381        11
+       remorse      0.536     0.929     0.680        56
+       sadness      0.451     0.705     0.550       156
+      surprise      0.485     0.702     0.574       141
+       neutral      0.715     0.597     0.651      1787
+
+     micro avg      0.488     0.669     0.564      6329
+     macro avg      0.458     0.644     0.519      6329
+  weighted avg      0.541     0.669     0.583      6329
+   samples avg      0.552     0.686     0.586      6329
+
+===== TEST SET REPORT (threshold_0.6) =====
+Exact-match accuracy: 0.4080
+                precision    recall  f1-score   support
+
+    admiration      0.645     0.746     0.692       504
+     amusement      0.729     0.947     0.824       264
+         anger      0.475     0.490     0.483       198
+     annoyance      0.345     0.406     0.373       320
+      approval      0.431     0.433     0.432       351
+        caring      0.388     0.511     0.441       135
+     confusion      0.286     0.693     0.405       153
+     curiosity      0.446     0.813     0.576       284
+        desire      0.554     0.554     0.554        83
+disappointment      0.298     0.411     0.345       151
+   disapproval      0.352     0.584     0.439       267
+       disgust      0.469     0.553     0.507       123
+ embarrassment      0.517     0.405     0.455        37
+    excitement      0.335     0.563     0.420       103
+          fear      0.512     0.821     0.631        78
+     gratitude      0.859     0.935     0.895       352
+         grief      0.500     0.167     0.250         6
+           joy      0.494     0.714     0.584       161
+          love      0.745     0.870     0.802       238
+   nervousness      0.381     0.348     0.364        23
+      optimism      0.525     0.613     0.566       186
+         pride      0.583     0.438     0.500        16
+   realization      0.248     0.255     0.252       145
+        relief      0.300     0.545     0.387        11
+       remorse      0.543     0.911     0.680        56
+       sadness      0.497     0.622     0.553       156
+      surprise      0.540     0.674     0.599       141
+       neutral      0.760     0.504     0.606      1787
+
+     micro avg      0.542     0.608     0.573      6329
+     macro avg      0.491     0.590     0.522      6329
+  weighted avg      0.583     0.608     0.578      6329
+   samples avg      0.571     0.625     0.577      6329
+
+===== TEST SET REPORT (per_class_thresholds) =====
+Exact-match accuracy: 0.3980
+                precision    recall  f1-score   support
+
+    admiration      0.690     0.698     0.694       504
+     amusement      0.752     0.928     0.831       264
+         anger      0.475     0.490     0.483       198
+     annoyance      0.304     0.522     0.384       320
+      approval      0.365     0.521     0.429       351
+        caring      0.455     0.415     0.434       135
+     confusion      0.414     0.458     0.435       153
+     curiosity      0.499     0.641     0.561       284
+        desire      0.576     0.458     0.510        83
+disappointment      0.298     0.411     0.345       151
+   disapproval      0.352     0.584     0.439       267
+       disgust      0.545     0.390     0.455       123
+ embarrassment      0.583     0.378     0.459        37
+    excitement      0.295     0.573     0.389       103
+          fear      0.570     0.731     0.640        78
+     gratitude      0.943     0.892     0.917       352
+         grief      0.273     0.500     0.353         6
+           joy      0.494     0.714     0.584       161
+          love      0.763     0.853     0.806       238
+   nervousness      0.412     0.304     0.350        23
+      optimism      0.525     0.613     0.566       186
+         pride      0.667     0.375     0.480        16
+   realization      0.356     0.145     0.206       145
+        relief      0.300     0.545     0.387        11
+       remorse      0.547     0.929     0.689        56
+       sadness      0.578     0.571     0.574       156
+      surprise      0.540     0.674     0.599       141
+       neutral      0.604     0.808     0.692      1787
+
+     micro avg      0.542     0.672     0.600      6329
+     macro avg      0.506     0.576     0.525      6329
+  weighted avg      0.557     0.672     0.602      6329
+   samples avg      0.597     0.698     0.619      6329

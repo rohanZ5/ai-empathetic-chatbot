@@ -1,0 +1,362 @@
+/* Shared wellbeing widgets */
+
+.selfcare-panel {
+  padding: 1.35rem 1.4rem;
+  border-radius: var(--radius-md);
+  background: rgba(255, 252, 246, 0.92);
+  border: 1px solid rgba(240, 196, 154, 0.45);
+  box-shadow: var(--soft-card-shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  height: 100%;
+}
+
+.selfcare-panel.type-breathing {
+  border-color: rgba(240, 196, 154, 0.55);
+}
+
+.selfcare-panel.type-comfort {
+  border-color: rgba(201, 184, 221, 0.5);
+}
+
+.selfcare-panel.type-warmth {
+  border-color: rgba(111, 176, 135, 0.4);
+}
+
+.selfcare-panel-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.selfcare-panel-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(240, 196, 154, 0.3);
+  color: #9a6f45;
+  flex-shrink: 0;
+}
+
+.selfcare-kicker {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  margin-bottom: 0.15rem;
+}
+
+.selfcare-panel-head h3 {
+  font-size: 1.15rem;
+}
+
+.selfcare-matched {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.selfcare-matched strong {
+  color: var(--color-primary-deep);
+  font-weight: 600;
+}
+
+.selfcare-message {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  line-height: 1.55;
+}
+
+.selfcare-breath {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0;
+}
+
+.selfcare-breath-circle {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(240, 196, 154, 0.32);
+  color: #9a6f45;
+  border: 1px solid rgba(240, 196, 154, 0.5);
+  animation: breathe var(--breathing-cycle);
+}
+
+.selfcare-breath span {
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
+.selfcare-steps {
+  margin: 0;
+  padding-left: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  color: var(--color-text-main);
+}
+
+.selfcare-complete {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  width: 100%;
+  min-height: 44px;
+  padding: 0.7rem 1rem;
+  border-radius: 999px;
+  background: var(--color-primary);
+  color: var(--color-text-on-accent);
+  font-weight: 500;
+  font-size: 0.875rem;
+  transition: background var(--transition-fast), transform var(--transition-fast);
+}
+
+.selfcare-complete:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+  transform: translateY(-2px);
+}
+
+.selfcare-complete.is-done {
+  background: var(--color-primary-deep);
+}
+
+.selfcare-complete:disabled {
+  cursor: default;
+  transform: none;
+}
+
+/* Streak quest */
+.streak-quest {
+  padding: 1.25rem 1.35rem;
+}
+
+.streak-quest-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.streak-kicker {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.streak-quest-top h3 {
+  font-size: 1.5rem;
+}
+
+.streak-ring {
+  --p: 0%;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background:
+    conic-gradient(var(--color-primary) var(--p), rgba(46, 53, 40, 0.1) 0);
+  position: relative;
+}
+
+.streak-ring::before {
+  content: '';
+  position: absolute;
+  inset: 6px;
+  border-radius: 50%;
+  background: var(--color-bg);
+}
+
+.streak-ring span {
+  position: relative;
+  z-index: 1;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-primary-deep);
+}
+
+.streak-label {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  margin-bottom: 0.85rem;
+}
+
+.streak-track {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.35rem;
+  margin-bottom: 0.75rem;
+}
+
+.streak-milestone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.streak-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: rgba(46, 53, 40, 0.12);
+  border: 2px solid rgba(46, 53, 40, 0.12);
+}
+
+.streak-milestone.reached .streak-dot {
+  background: var(--color-primary);
+  border-color: var(--color-primary-deep);
+}
+
+.streak-milestone.next .streak-dot {
+  box-shadow: 0 0 0 4px rgba(111, 176, 135, 0.2);
+  border-color: var(--color-primary);
+}
+
+.streak-day {
+  font-size: 0.7rem;
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+.streak-bar {
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(46, 53, 40, 0.08);
+  overflow: hidden;
+}
+
+.streak-bar-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--color-primary-soft), var(--color-primary));
+  transition: width 550ms cubic-bezier(0.3, 0, 0.15, 1);
+}
+
+/* Achievements */
+.achievement-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  gap: 0.85rem;
+}
+
+.achievement-grid.compact {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 180px), 1fr));
+}
+
+.achievement-card {
+  padding: 1.1rem 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  min-width: 0;
+  transition: transform var(--transition-main);
+}
+
+.achievement-card.earned:hover {
+  transform: translateY(-3px);
+}
+
+.achievement-card.locked {
+  opacity: 0.78;
+}
+
+.achievement-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.25rem;
+}
+
+.achievement-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(111, 176, 135, 0.16);
+  font-size: 1.1rem;
+}
+
+.achievement-card.earned .achievement-icon {
+  background: rgba(111, 176, 135, 0.28);
+}
+
+.achievement-points {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--color-primary-deep);
+  background: rgba(111, 176, 135, 0.12);
+  padding: 0.2rem 0.5rem;
+  border-radius: 999px;
+}
+
+.achievement-card h4 {
+  font-size: 0.95rem;
+  font-family: var(--font-heading);
+  font-weight: 500;
+}
+
+.achievement-card p {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+  line-height: 1.45;
+  flex: 1;
+}
+
+.achievement-progress {
+  margin-top: 0.45rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.achievement-progress-track {
+  height: 7px;
+  border-radius: 999px;
+  background: rgba(46, 53, 40, 0.08);
+  overflow: hidden;
+}
+
+.achievement-progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: var(--color-primary);
+  transition: width 550ms cubic-bezier(0.3, 0, 0.15, 1);
+}
+
+.achievement-card.earned .achievement-progress-fill {
+  background: var(--color-primary-deep);
+}
+
+.achievement-count {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.achievements-empty {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 520px) {
+  .achievement-grid,
+  .achievement-grid.compact {
+    grid-template-columns: 1fr;
+  }
+}

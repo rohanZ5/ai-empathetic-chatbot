@@ -1,0 +1,79 @@
+.need-help-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.6rem 0.95rem;
+  border-radius: 999px;
+  background: var(--color-attention);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  box-shadow: 0 10px 22px -14px rgba(154, 85, 48, 0.6);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.need-help-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 26px -14px rgba(154, 85, 48, 0.7);
+}
+
+.need-help-btn:focus-visible {
+  outline: 2px solid #9a5530;
+  outline-offset: 2px;
+}
+
+.need-help-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(46, 53, 40, 0.35);
+  backdrop-filter: blur(2px);
+}
+
+.need-help-dialog {
+  width: 100%;
+  max-width: 560px;
+  border-radius: var(--radius-md);
+  background: var(--color-bg);
+  box-shadow: 0 24px 60px -24px rgba(46, 53, 40, 0.45);
+  outline: none;
+}
+
+.need-help-dialog .crisis-banner {
+  margin-bottom: 0;
+}
+
+/* Mobile-only header holding the button (the sidebar becomes a bottom bar on mobile). */
+.mobile-header {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .mobile-header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: calc(-1 * var(--spacing-4)) calc(-1 * var(--spacing-4)) var(--spacing-4);
+    padding: 0.6rem var(--spacing-4);
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid rgba(46, 53, 40, 0.08);
+  }
+
+  .mobile-header-logo {
+    font-weight: 600;
+    color: var(--color-text-main);
+  }
+
+  .sidebar-help {
+    display: none;
+  }
+}

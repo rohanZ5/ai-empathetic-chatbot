@@ -1,0 +1,33 @@
+{
+  "threshold": 0.6,
+  "per_class": {
+    "admiration": 0.75,
+    "amusement": 0.75,
+    "anger": 0.6,
+    "annoyance": 0.5,
+    "approval": 0.5,
+    "caring": 0.75,
+    "confusion": 0.8,
+    "curiosity": 0.8,
+    "desire": 0.75,
+    "disappointment": 0.6,
+    "disapproval": 0.6,
+    "disgust": 0.8,
+    "embarrassment": 0.7,
+    "excitement": 0.55,
+    "fear": 0.75,
+    "gratitude": 0.85,
+    "grief": 0.3,
+    "joy": 0.6,
+    "love": 0.65,
+    "nervousness": 0.7,
+    "optimism": 0.6,
+    "pride": 0.75,
+    "realization": 0.8,
+    "relief": 0.6,
+    "remorse": 0.55,
+    "sadness": 0.7,
+    "surprise": 0.6,
+    "neutral": 0.3
+  }
+}
